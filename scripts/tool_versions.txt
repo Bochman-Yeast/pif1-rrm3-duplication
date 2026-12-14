@@ -1,0 +1,29 @@
+# Tool versions and seeds
+
+## Software (as recorded in the repository and re-checked on Quartz 2026-12-08)
+| Tool | Version | Status |
+|---|---|---|
+| IQ-TREE | 3.1.4 (iqtree3, Linux x86_64, built 2026-09-29) | checked 2026-12-08 |
+| MAFFT | v7.526 | checked 2026-12-08 |
+| trimAl | v1.5.rev1 (build 2025-11-25); `-automated1` | checked 2026-12-08 (earlier notes said "1.5.1") |
+| FastME | 2.1.6.3 | checked 2026-12-08 |
+| GeneRax | 2.0.4 (EVAL; rates NOT optimised, reported reconciliation likelihood = 0) | named in run logs; the binary does not start in a plain batch environment without the MPI module, so not re-run for a version string |
+| HMMER (hmmsearch) | not recorded in this bundle (the Methods draft and an older checklist say 3.4) | UNVERIFIED |
+| Foldseek | not recorded (an older checklist says "foldseek 10") | UNVERIFIED (binary fails to load in a plain batch environment) |
+| AlphaFold 3 | 3.0.3 (top-ranked of 5 samples, seed 1 for ancestors) | from pipeline notes |
+| AlphaFold DB | v6, 827 models; **download date not recorded** | open item |
+| UniProt retrieval | IPR048293 ∩ taxonomy 4751 (Fungi), 2026-11-18 | from Methods |
+| Pfam HMM | PF05970.22 | from pipeline script 01 |
+
+## Models
+Amino acids: LG+I+G4 (main), Q.INSECT+R10 (ModelFinder BIC best of 182), LG+C20+F+G (PMSF). AA+3Di: partitioned, LG+G on 194 amino-acid columns and 3DI+G (3DiPhy matrix, 3DI.nexus) on 194 3Di columns. AU tests: 10,000 RELL replicates.
+
+## Seeds (IQ-TREE `--seed`; manuscript "seed i" = search number i)
+- Amino-acid searches 1-20: 100+i. Outgroup-removal searches 1-10: 200+i. AA+3Di searches 1-10: 300+i. AA+3Di constrained 1-5: 400+i. Robustness variants: 500+s.
+- UFBoot runs: 701 (amino acids), 702 (AA+3Di). ModelFinder: 801. Five searches under Q.INSECT+R10: 811-815.
+- Review-2 (SH-aLRT on fixed trees 901/902; PMSF 721/722; fast-site removal 741-743 AA and 751-753 AA+3Di; long-branch removal 761-763 and 771-773; graded constraints 781-782 AA and 791-792 AA+3Di; AU tests 911-913; GeneRax default seed 123).
+- Review-3 (strong search 3000+task index; searches without A0A5C3EV21 4000+task index; alignment variants 5000+task index; simulations: AliSim seed 1000+100*tree_index+replicate, tree_index 0 = deep ml_s10, 1 = Saccharomycotina-only ml_s1; search seeds 2000+task index; true-tree evaluation seed 7).
+- Seed numbers overlap across analyses in a few places (for example 701/702 and 801-803 appear in different batches); each analysis used its own alignment or tree, so no run reused another's seed on the same input.
+
+## Commands
+Per-analysis commands are in the repository (`scripts/pipeline/01-14`, `scripts/quartz_slurm`); the repository is private (GitHub org Bochman-Yeast, repo pif1-rrm3-structural-phylogenetics, last pushed commit f570309). Review-2 and review-3 job scripts are **not** in the repository (push on hold); their IQ-TREE flags are summarised in Supplementary Methods 10 of the supplement. Strong-search flags: `-nstop 500 -pers 0.3 --allnni` plus `--ninit 500 --ntop 50 --nbest 10` for random starts.
