@@ -1,0 +1,24 @@
+bootstrap_trees,target,clade_tips,trees_with_clade,n_trees,pct,label
+support/sup_aa.ufboot,inputs/ml_s10.treefile,988,9.0,1000.0,0.9,
+support/sup_aa.ufboot,inputs/ml_s1.treefile,206,12.0,1000.0,1.2,
+support/sup_aa.ufboot,support/sup_aa.treefile,205,587.0,1000.0,58.7,
+support/sup_aa3di.ufboot,inputs/aa3di_s4.treefile,204,0.0,1000.0,0.0,
+support/sup_aa3di.ufboot,inputs/aa3di_s5.treefile,206,0.0,1000.0,0.0,
+support/sup_aa3di.ufboot,inputs/aa3di_s2.treefile,910,0.0,1000.0,0.0,
+support/sup_aa3di.ufboot,support/sup_aa3di.treefile,987,211.0,1000.0,21.1,
+pmsf/pmsf_ml_s10.ufboot,pmsf/pmsf_ml_s10.treefile,984,118.0,1000.0,11.8,
+pmsf/pmsf_ml_s10.ufboot,inputs/ml_s1.treefile,206,0.0,1000.0,0.0,
+pmsf/pmsf_ml_s1.ufboot,pmsf/pmsf_ml_s1.treefile,205,865.0,1000.0,86.5,
+pmsf/pmsf_ml_s1.ufboot,inputs/ml_s10.treefile,988,8.0,1000.0,0.8,
+node label (SH-aLRT/UFBoot),support/sup_aa.treefile Pif1-type daughter,101,,,,44
+node label (SH-aLRT/UFBoot),support/sup_aa.treefile Rrm3-type daughter,104,,,,46
+node label (SH-aLRT/UFBoot),support/sup_aa.treefile duplication node,205,,,,71
+node label (SH-aLRT/UFBoot),support/sup_aa3di.treefile Rrm3-type daughter,889,,,,43
+node label (SH-aLRT/UFBoot),support/sup_aa3di.treefile Pif1-type daughter,98,,,,100
+node label (SH-aLRT/UFBoot),support/sup_aa3di.treefile duplication node,987,,,,22
+node label (SH-aLRT/UFBoot),pmsf/pmsf_ml_s10.treefile Rrm3-type daughter,886,,,,72.9/18
+node label (SH-aLRT/UFBoot),pmsf/pmsf_ml_s10.treefile Pif1-type daughter,98,,,,97.8/61
+node label (SH-aLRT/UFBoot),pmsf/pmsf_ml_s10.treefile duplication node,984,,,,0/11
+node label (SH-aLRT/UFBoot),pmsf/pmsf_ml_s1.treefile Pif1-type daughter,99,,,,83.1/98
+node label (SH-aLRT/UFBoot),pmsf/pmsf_ml_s1.treefile Rrm3-type daughter,106,,,,94.8/87
+node label (SH-aLRT/UFBoot),pmsf/pmsf_ml_s1.treefile duplication node,205,,,,97.5/90

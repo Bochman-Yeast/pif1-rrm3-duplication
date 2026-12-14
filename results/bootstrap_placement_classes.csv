@@ -1,0 +1,5 @@
+bootstrap_trees,n,Saccharomycotina-only,intermediate,deep
+support/sup_aa.ufboot,1000,928,42,30
+support/sup_aa3di.ufboot,1000,129,234,637
+pmsf/pmsf_ml_s10.ufboot,1000,10,0,990
+pmsf/pmsf_ml_s1.ufboot,1000,978,3,19

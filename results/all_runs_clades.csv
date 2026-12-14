@@ -1,0 +1,69 @@
+set,run,lnL,clade_tips,pct_sacc,clade,node_label,nonsac
+support,sup_aa,-86299.4588,205,100.0,Saccharomycotina-only,71,
+support,sup_aa3di,-169840.6421,987,21.9,deep,22,771 proteins
+pmsf,pmsf_ml_s1,-83966.5224,205,100.0,Saccharomycotina-only,97.5/90,
+pmsf,pmsf_ml_s10,-84010.4515,984,22.0,deep,0/11,768 proteins
+fastsite,fs_aa3di_m10_s1,-138823.5444,911,23.7,deep,,695 proteins
+fastsite,fs_aa3di_m10_s2,-138784.6053,980,22.0,deep,,764 proteins
+fastsite,fs_aa3di_m10_s3,-138916.5248,942,22.9,deep,,726 proteins
+fastsite,fs_aa3di_m20_s1,-110879.8581,980,22.0,deep,,764 proteins
+fastsite,fs_aa3di_m20_s2,-110961.5953,987,21.9,deep,,771 proteins
+fastsite,fs_aa3di_m20_s3,-110878.2271,980,22.0,deep,,764 proteins
+fastsite,fs_aa3di_m30_s1,-87118.0094,215,96.3,Saccharomycotina-only,,8 proteins
+fastsite,fs_aa3di_m30_s2,-87195.6053,980,22.0,deep,,764 proteins
+fastsite,fs_aa3di_m30_s3,-87145.1039,980,22.0,deep,,764 proteins
+fastsite,fs_aa3di_m40_s1,-66064.394,963,22.2,deep,,749 proteins
+fastsite,fs_aa3di_m40_s2,-66227.5008,964,22.2,deep,,750 proteins
+fastsite,fs_aa3di_m40_s3,-66182.6029,977,21.8,deep,,764 proteins
+fastsite,fs_aa3di_m50_s1,-48419.1522,962,22.2,deep,,748 proteins
+fastsite,fs_aa3di_m50_s2,-48487.1593,374,55.1,intermediate,,168 proteins
+fastsite,fs_aa3di_m50_s3,-48510.7441,344,59.0,intermediate,,141 proteins
+fastsite,fs_aa_m10_s1,-63422.6391,988,21.9,deep,,772 proteins
+fastsite,fs_aa_m10_s2,-63437.3952,984,22.0,deep,,768 proteins
+fastsite,fs_aa_m10_s3,-63400.1382,204,100.0,Saccharomycotina-only,,
+fastsite,fs_aa_m20_s1,-44522.3978,988,21.9,deep,,772 proteins
+fastsite,fs_aa_m20_s2,-44495.8337,216,94.0,intermediate,,13 proteins
+fastsite,fs_aa_m20_s3,-44434.9241,988,21.9,deep,,772 proteins
+fastsite,fs_aa_m30_s1,-31350.9344,987,21.9,deep,,771 proteins
+fastsite,fs_aa_m30_s2,-31361.2894,988,21.9,deep,,772 proteins
+fastsite,fs_aa_m30_s3,-31371.6845,964,22.4,deep,,748 proteins
+fastsite,fs_aa_m40_s1,-19662.843,978,22.1,deep,,762 proteins
+fastsite,fs_aa_m40_s2,-19714.9569,203,100.0,Saccharomycotina-only,,
+fastsite,fs_aa_m40_s3,-19696.957,987,21.9,deep,,771 proteins
+fastsite,fs_aa_m50_s1,-11398.384,946,22.5,deep,,733 proteins
+fastsite,fs_aa_m50_s2,-11361.49,974,22.1,deep,,759 proteins
+fastsite,fs_aa_m50_s3,-11376.306,905,22.0,deep,,706 proteins
+longbranch,lb_aa3di_n100_s1,-135619.4178,881,19.4,deep,,710 proteins
+longbranch,lb_aa3di_n100_s2,-135605.5915,881,19.4,deep,,710 proteins
+longbranch,lb_aa3di_n100_s3,-135560.3848,166,100.0,Saccharomycotina-only,,
+longbranch,lb_aa3di_n25_s1,-159808.5073,194,100.0,Saccharomycotina-only,,
+longbranch,lb_aa3di_n25_s2,-159831.0946,194,100.0,Saccharomycotina-only,,
+longbranch,lb_aa3di_n25_s3,-159890.3028,194,100.0,Saccharomycotina-only,,
+longbranch,lb_aa3di_n50_s1,-151251.9684,186,100.0,Saccharomycotina-only,,
+longbranch,lb_aa3di_n50_s2,-151269.7982,260,73.1,intermediate,,70 proteins
+longbranch,lb_aa3di_n50_s3,-151224.8018,186,100.0,Saccharomycotina-only,,
+longbranch,lb_aa_n100_s1,-64983.9214,888,19.3,deep,,717 proteins
+longbranch,lb_aa_n100_s2,-64960.9613,166,100.0,Saccharomycotina-only,,
+longbranch,lb_aa_n100_s3,-64979.9445,166,100.0,Saccharomycotina-only,,
+longbranch,lb_aa_n25_s1,-80094.7019,195,100.0,Saccharomycotina-only,,
+longbranch,lb_aa_n25_s2,-80085.1197,195,100.0,Saccharomycotina-only,,
+longbranch,lb_aa_n25_s3,-80102.847,195,100.0,Saccharomycotina-only,,
+longbranch,lb_aa_n50_s1,-74554.7973,186,100.0,Saccharomycotina-only,,
+longbranch,lb_aa_n50_s2,-74558.8717,186,100.0,Saccharomycotina-only,,
+longbranch,lb_aa_n50_s3,-74568.7824,186,100.0,Saccharomycotina-only,,
+constrained,gc_aa3di_ascomycota_s1,-170156.2349,205,100.0,Saccharomycotina-only,,
+constrained,gc_aa3di_ascomycota_s2,-170158.9398,206,100.0,Saccharomycotina-only,,
+constrained,gc_aa3di_dikarya_s1,-169982.9637,203,100.0,Saccharomycotina-only,,
+constrained,gc_aa3di_dikarya_s2,-169917.6754,203,100.0,Saccharomycotina-only,,
+constrained,gc_aa3di_saccharomyceta_s1,-170152.1395,205,100.0,Saccharomycotina-only,,
+constrained,gc_aa3di_saccharomyceta_s2,-170128.3871,205,100.0,Saccharomycotina-only,,
+constrained,gc_aa3di_saccharomycotina_s1,-170099.0,204,100.0,Saccharomycotina-only,,
+constrained,gc_aa3di_saccharomycotina_s2,-169914.0061,205,100.0,Saccharomycotina-only,,
+constrained,gc_aa_ascomycota_s1,-86377.7027,210,97.6,Saccharomycotina-only,,"A0A2P5HGU5, A0A423WMC8, A0A423XK23, A0AAD9SP23, A0ABR4F3V5"
+constrained,gc_aa_ascomycota_s2,-86370.5997,210,97.6,Saccharomycotina-only,,"A0A2P5HGU5, A0A423WMC8, A0A423XK23, A0AAD9SP23, A0ABR4F3V5"
+constrained,gc_aa_dikarya_s1,-86267.8191,206,99.5,Saccharomycotina-only,,A0A9Q3DCC3
+constrained,gc_aa_dikarya_s2,-86333.623,204,100.0,Saccharomycotina-only,,
+constrained,gc_aa_saccharomyceta_s1,-86412.3546,205,100.0,Saccharomycotina-only,,
+constrained,gc_aa_saccharomyceta_s2,-86441.9351,210,97.6,Saccharomycotina-only,,"A0A2P5HGU5, A0A423WMC8, A0A423XK23, A0AAD9SP23, A0ABR4F3V5"
+constrained,gc_aa_saccharomycotina_s1,-86280.6391,205,100.0,Saccharomycotina-only,,
+constrained,gc_aa_saccharomycotina_s2,-86278.2704,204,100.0,Saccharomycotina-only,,

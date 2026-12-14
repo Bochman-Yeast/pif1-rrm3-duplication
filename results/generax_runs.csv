@@ -1,0 +1,13 @@
+run,rates,rec_lnL,event_counts
+aa_s10_deep_UndatedDL_grafted,per family rates,0,S:478 SL:2975 D:504 T:0 TL:0 L:0 Leaf:983 
+aa_s10_deep_UndatedDL_ncbi,per family rates,0,S:476 SL:2754 D:506 T:0 TL:0 L:0 Leaf:983 
+s4_noEV21_UndatedDL_grafted,per family rates,0,S:468 SL:3491 D:513 T:0 TL:0 L:0 Leaf:982 
+s4_noEV21_UndatedDL_ncbi,per family rates,0,S:479 SL:3211 D:502 T:0 TL:0 L:0 Leaf:982 
+s4_withEV21_UndatedDTL_grafted,per family rates,0,S:497 SL:521 D:88 T:397 TL:0 L:0 Leaf:983 
+s4_withEV21_UndatedDTL_ncbi,per family rates,0,S:498 SL:561 D:90 T:394 TL:0 L:0 Leaf:983 
+s5_noEV21_UndatedDL_grafted,per family rates,0,S:457 SL:3528 D:524 T:0 TL:0 L:0 Leaf:982 
+s5_noEV21_UndatedDL_ncbi,per family rates,0,S:469 SL:3225 D:512 T:0 TL:0 L:0 Leaf:982 
+s5_noEV21_UndatedDTL_grafted,per family rates,0,S:495 SL:494 D:81 T:405 TL:0 L:0 Leaf:982 
+s5_noEV21_UndatedDTL_ncbi,per family rates,0,S:497 SL:524 D:81 T:403 TL:0 L:0 Leaf:982 
+s5_withEV21_UndatedDTL_grafted,per family rates,0,S:495 SL:494 D:81 T:406 TL:0 L:0 Leaf:983 
+s5_withEV21_UndatedDTL_ncbi,per family rates,0,S:497 SL:520 D:80 T:405 TL:0 L:0 Leaf:983 
